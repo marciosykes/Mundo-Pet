@@ -1,7 +1,7 @@
 {
   "name": "mundo-pet",
   "description": "Aplicação Web de agendamento para serviços pet",
-  "author": "Maiqui Pirolli Tomé",
+  "author": "Márcio Lima",
   "scripts": {
     "server": "json-server --watch server.json --port 3333",
     "dev": "webpack serve",
